@@ -1,0 +1,13 @@
+{
+  "plugins": {
+    "react-doctor": {
+      "enabled": true
+    },
+    "expo": {
+      "enabled": true
+    },
+    "supabase": {
+      "enabled": true
+    }
+  }
+}
