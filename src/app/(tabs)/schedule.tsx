@@ -1,10 +1,5 @@
-import { ScreenLayout } from "@/components/layout/screen-layout";
+import { ScheduleDashboard } from "@/features/schedule/components/schedule-dashboard";
 
 export default function ScheduleScreen() {
-  return (
-    <ScreenLayout
-      title="Schedule"
-      description="Weekly meeting assignments, ministry service schedules, and related duties will be listed here."
-    />
-  );
+  return <ScheduleDashboard />;
 }
